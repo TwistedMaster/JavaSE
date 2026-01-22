@@ -1,0 +1,28 @@
+# Mac系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+build/
+
+# 编译文件
+*.class
+*.jar
+*.war
+*.ear
+
+# 日志
+*.log
+logs/
+
+# 敏感信息
+application.properties
+application-dev.yml
+*.key
+*.p12
